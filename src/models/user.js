@@ -34,7 +34,18 @@ const userSchema = new mongoose.Schema({
     type: String,
     required: true,
     minlength: 6
+  },
+  photoUrl:{
+    type: String
+  },
+  about:{
+    type: String,
+    default: "Default"
+  },
+  skills:{
+    type: [String]
   }
+
 }, { timestamps: true });
 
 // Create the model
